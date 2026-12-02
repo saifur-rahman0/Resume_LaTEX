@@ -1,0 +1,47 @@
+%==================== PROJECTS ====================%
+
+\section{Projects}
+
+\subsection*{ShEC CSE: Departmental Management \& Community App \hfill \small\normalfont \href{https://github.com/saifur-rahman0/ShEC-CSE}{[GitHub]}}
+
+\begin{itemize}
+    \item Built a cross platform Flutter application actively supporting 800+ engineering students and 30+ faculty members across Android and iOS.
+    \item Implemented BLoC state architecture across 4 decoupled modules (Auth, Notice, Accounting, Chat), reducing code duplication by 35\%.
+    \item Designed resilient multi tier storage: routed media uploads to Cloudflare R2 with Supabase fallback, reducing cloud storage bandwidth costs by 65\% via on the fly WebP compression.
+    \item Implemented real time peer to peer and group messaging with Supabase Realtime WebSockets, supporting 50+ concurrent users with sub 50ms message latency.
+    \item Integrated Firebase Auth, CGPA calculator, club accounting ledger, and role based access control for student and committee accounts.
+    \item Scraped live Dhaka University semester examination results via a custom scraper API, reducing manual result lookup time by 80\%.
+    \item \textit{Tech:} Flutter, Dart, Supabase (Realtime, Edge Functions), PostgreSQL, Firebase Auth, Cloudflare R2, BLoC.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{BdSL Mobile: AI Powered Sign Language App \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Sign-Language-App}{[GitHub]}}
+
+\begin{itemize}
+    \item Designed a production grade cross platform Flutter app delivering real time gesture recognition for 401 sign vocabulary classes.
+    \item Implemented Hybrid Dual Engine AI: 100\% offline on device ONNX Runtime inference ($\sim$35ms latency) and cloud REST API fallback via Hugging Face ($\sim$300ms).
+    \item Integrated Bangla Text to Speech voice synthesis and sentence builder UI, verbalizing 50+ gesture phrases with zero internet dependency.
+    \item Built a 3 step visual rhythm guided recording studio with 3.0s auto capping and cancellation tokens, achieving 98\% successful recording rates.
+    \item Applied Neumorphism UI design with custom 60 FPS animations, gradient cards, and fully responsive layouts across diverse screen sizes.
+    \item \textit{Tech:} Flutter, Dart, ONNX Runtime, Google ML Kit, flutter\_tts, Neumorphism UI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Guava Disease Recognition App \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Guava_Dieses_Recognition_app}{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a Flutter mobile client connected to a FastAPI backend for real time guava disease classification from camera captures across 9 crop pathologies.
+    \item Integrated camera capture, on device image preprocessing, and REST API inference with visual disease diagnostics rendered in sub 2 seconds.
+    \item \textit{Tech:} Flutter, Dart, FastAPI, REST APIs, Camera Plugin.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Additional Flutter Apps}
+
+\begin{itemize}
+    \item \textbf{To Do App:} Engineered task management app with BLoC pattern, SQLite offline persistence, and dynamic dark/light themes across 1000+ local tasks.
+    \item \textbf{BMI Calculator:} Developed metric/imperial BMI calculator with visual classification gauges and responsive UI components for health tracking.
+\end{itemize}

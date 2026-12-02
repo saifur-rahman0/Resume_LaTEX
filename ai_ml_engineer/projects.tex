@@ -1,0 +1,47 @@
+%==================== PROJECTS ====================%
+
+\section{Projects}
+
+\subsection*{BdSLW401: Bengali Sign Language Recognition \hfill \small\normalfont \href{https://huggingface.co/spaces/saifur2025/BdSLW}{[Live Demo]} \href{https://github.com/saifur-rahman0/Bangla-Sign-Language-Word-Recognition}{[GitHub]}}
+
+\begin{itemize}
+    \item Architected an end to end gesture recognition framework classifying \textbf{401 Bengali Sign Language word classes} across 102K+ video samples, processing \textbf{129 keypoints (387 dimensions per frame)} via MediaPipe Holistic.
+    \item Formulated novel \textbf{RQE SF normalization} (Relative Quantization Encoding with Shoulder Fixing), eliminating distance and camera angle variance to boost cross subject generalization by 14.2\%.
+    \item Trained a \textbf{Temporal Self Attention Transformer} achieving \textbf{99.64\% Top 1 accuracy} (2.60M parameters, 12.4ms CPU latency), reducing word error rate to 0.36\% compared to 89.5\% baseline methods.
+    \item Integrated \textbf{Explainable AI (Grad CAM)} spatial heatmaps and temporal saliency curves, validating 95\%+ alignment with biological gesture articulation points.
+    \item \textit{Tech:} Python, PyTorch, MediaPipe, ONNX Runtime, Transformers, Grad CAM, FastAPI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Guava Fruit \& Leaf Disease Detection AI \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Guava-Fruit-diseases-using-machine-learning}{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a dual classification pipeline evaluating 12K+ field images to diagnose \textbf{9 pathological conditions} across guava fruits (4 classes) and leaves (5 classes).
+    \item Achieved \textbf{96.8\% accuracy on fruits} and \textbf{97.5\% accuracy on leaves} using fine tuned \textbf{EfficientNet B3}, outperforming baseline CNN models by 8.4\% in diagnostic precision.
+    \item Generated \textbf{Grad CAM} visual lesion heatmaps to eliminate false positive background detections, increasing clinical diagnostic trust among 50+ local agricultural users.
+    \item Deployed scalable inference backend via Dockerized FastAPI REST service with sub 50ms response times and connected Flutter mobile client.
+    \item \textit{Tech:} Python, PyTorch, TensorFlow, EfficientNet, ViT, Grad CAM, Docker, FastAPI, Flutter.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{BdSL Mobile: On Device Sign Language App \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Sign-Language-App}{[GitHub]}}
+
+\begin{itemize}
+    \item Built a cross platform mobile app with \textbf{hybrid dual engine AI}: 100\% offline on device inference via \textbf{ONNX Runtime} ($\sim$35ms latency) and cloud fallback via Hugging Face ($\sim$300ms).
+    \item Synthesized speech in real time using \textbf{Bangla Text to Speech} and a custom sentence builder, vocalizing 50+ accumulated gesture phrases with zero cloud network dependency.
+    \item Implemented real time \textbf{Explainable AI} breakdown, dynamically calculating anatomical contribution percentages across left hand, right hand, and body pose cues.
+    \item \textit{Tech:} Flutter, Dart, ONNX Runtime, Google ML Kit, Bangla TTS, Neumorphism UI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Additional ML Projects}
+
+\begin{itemize}
+    \item \textbf{Video Classification:} Implemented spatial temporal deep learning in PyTorch on UCF101 dataset (13K+ clips), achieving 88.5\% top 1 action recognition accuracy.
+    \item \textbf{IMDB Sentiment Analysis:} Benchmarked Logistic Regression, Naive Bayes, and LSTM across 50K reviews, raising sentiment classification F1 score to 89.2\% using word embeddings.
+    \item \textbf{Fashion Recommendation:} Engineered multimodal recommendation engine indexing 20K+ items, fusing CV visual embeddings with LLMs to increase item relevance scores by 22\%.
+    \item \textbf{Real Time Face Recognition:} Deployed OpenCV and CNN landmark alignment pipeline processing live 30 FPS video streams for identity verification.
+\end{itemize}

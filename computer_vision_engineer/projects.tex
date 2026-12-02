@@ -1,0 +1,47 @@
+%==================== PROJECTS ====================%
+
+\section{Projects}
+
+\subsection*{BdSLW401: Bengali Sign Language Recognition \hfill \small\normalfont \href{https://huggingface.co/spaces/saifur2025/BdSLW}{[Live Demo]} \href{https://github.com/saifur-rahman0/Bangla-Sign-Language-Word-Recognition}{[GitHub]}}
+
+\begin{itemize}
+    \item Built an end to end vision pipeline recognizing \textbf{401 sign language classes} across 25K+ video sequences, extracting \textbf{129 keypoints (387 dims per frame)} via MediaPipe Holistic.
+    \item Invented \textbf{RQE SF normalization} using bi acromial shoulder fixing, eliminating subject distance variance to raise cross person generalization by 14.2\%.
+    \item Trained a \textbf{Temporal Self Attention Transformer} achieving \textbf{99.64\% Top 1 accuracy} (2.60M params, \textbf{12.4ms CPU latency}) and CNN BiLSTM at 98.85\%.
+    \item Implemented \textbf{Grad CAM} spatial heatmaps and temporal saliency curves, validating 95\%+ alignment with biological gesture focus.
+    \item \textit{Tech:} Python, PyTorch, MediaPipe Holistic, ONNX Runtime, Transformers, Grad CAM, FastAPI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Guava Fruit \& Leaf Disease Detection AI \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Guava-Fruit-diseases-using-machine-learning}{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a dual image classification pipeline across 12K+ field images diagnosing \textbf{9 pathological conditions} across guava fruits and leaves.
+    \item Achieved \textbf{96.8\% fruit accuracy} and \textbf{97.5\% leaf accuracy} via fine tuned \textbf{EfficientNet B3}, outperforming baseline CNN architectures by 8.4\%.
+    \item Applied \textbf{Grad CAM} feature attribution to pinpoint pathological lesions, eliminating false positive foliage alerts for 50+ local growers.
+    \item Deployed via Streamlit UI, Dockerized FastAPI with sub 50ms latency, and a connected Flutter mobile client.
+    \item \textit{Tech:} Python, PyTorch, TensorFlow, EfficientNet B3/V2, MobileNetV2, ViT, Grad CAM, Docker, FastAPI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{BdSL Mobile: Real Time On Device Vision App \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Sign-Language-App}{[GitHub]}}
+
+\begin{itemize}
+    \item Built a cross platform mobile app with \textbf{100\% offline on device inference} via ONNX Runtime ($\sim$35ms per frame) and cloud REST API fallback ($\sim$300ms).
+    \item Processed camera video streams in real time at 30 FPS using \textbf{Google ML Kit} for frame preprocessing and landmark tracking.
+    \item Implemented real time \textbf{Explainable AI} breakdown showing per region (hand, pose, face) percentage contributions to build user trust.
+    \item \textit{Tech:} Flutter, Dart, ONNX Runtime, Google ML Kit, Bangla TTS.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Additional Computer Vision Projects}
+
+\begin{itemize}
+    \item \textbf{Real Time Face Recognition:} Live webcam face detection, landmark alignment, and CNN based recognition processing 30 FPS streams (OpenCV).
+    \item \textbf{Video Action Classification:} Evaluated spatial temporal deep learning on UCF101 benchmark (13K+ clips), achieving 88.5\% action recognition accuracy.
+    \item \textbf{Bangla Handwritten Recognition:} CNN based OCR for Bengali characters, achieving 94.2\% test accuracy on 20K+ handwritten samples.
+    \item \textbf{MNIST Digit Recognition:} Built deep neural network classifier on standard MNIST benchmark (70K images), achieving 99.2\% test accuracy.
+\end{itemize}

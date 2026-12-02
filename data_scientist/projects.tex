@@ -1,0 +1,46 @@
+%==================== PROJECTS ====================%
+
+\section{Projects}
+
+\subsection*{BdSLW401: Large Scale Multi Class Classification System \hfill \small\normalfont \href{https://huggingface.co/spaces/saifur2025/BdSLW}{[Demo]} \href{https://github.com/saifur-rahman0/Bangla-Sign-Language-Word-Recognition}{[GitHub]}}
+
+\begin{itemize}
+    \item Designed a complete ML pipeline for \textbf{401 class classification} from 25K+ temporal video frames: data curation, custom normalization (\textbf{RQE SF}), model training, and production deployment.
+    \item Extracted and preprocessed \textbf{387 dimensional feature vectors} per video frame using MediaPipe Holistic, eliminating 99\% of camera angle noise.
+    \item Trained and evaluated \textbf{Temporal Transformer} (99.64\% accuracy, 2.60M parameters) against \textbf{CNN BiLSTM} (98.85\%) architectures using 5 fold cross validation.
+    \item Applied \textbf{Explainable AI (Grad CAM)} to interpret model predictions, validating 95\%+ alignment with actual human limb and hand movement.
+    \item \textit{Tech:} Python, PyTorch, Scikit-learn, NumPy, Pandas, MediaPipe, FastAPI.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Guava Disease Detection: Multi Label Image Classification \hfill \small\normalfont \href{https://github.com/saifur-rahman0/Guava-Fruit-diseases-using-machine-learning}{[GitHub]}}
+
+\begin{itemize}
+    \item Developed a \textbf{9 class image classification pipeline} across 12K+ agricultural images with stratified train test splits and synthetic augmentation.
+    \item Benchmarked \textbf{5 model architectures} (EfficientNet B3, MobileNetV2, ViT, MoE), selecting EfficientNet B3 to gain 8.4\% higher F1 score over baseline models.
+    \item Achieved \textbf{>97\% test accuracy} using transfer learning and domain specific hyperparameter tuning.
+    \item Generated \textbf{Grad CAM feature attribution} heatmaps validating model decisions against ground truth lesion coordinates to eliminate false alarms.
+    \item \textit{Tech:} Python, PyTorch, TensorFlow, Scikit-learn, EfficientNet, ViT, Grad CAM, Streamlit.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{IMDB Sentiment Analysis: NLP Classification \hfill \small\normalfont \href{https://github.com/saifur-rahman0}{[GitHub]}}
+
+\begin{itemize}
+    \item Built an end to end sentiment classification pipeline comparing Logistic Regression, Naive Bayes, and LSTM networks on 50K IMDB reviews.
+    \item Implemented \textbf{TF IDF vectorization} and word embedding feature representations, raising classification accuracy from 78.4\% to 89.2\%.
+    \item Evaluated model metrics using confusion matrices, precision, recall, and ROC AUC curves across 10K test samples.
+    \item \textit{Tech:} Python, Scikit-learn, TensorFlow/Keras, NLTK, Pandas, Matplotlib.
+\end{itemize}
+
+\vspace{3pt}
+
+\subsection*{Additional Data Science Projects}
+
+\begin{itemize}
+    \item \textbf{House Value Prediction:} Built supervised regression models on 5K+ housing records, reducing mean absolute error by 16\% through feature scaling and outlier filtering.
+    \item \textbf{Fashion Recommendation:} Implemented multimodal recommendation engine indexing 20K+ catalog items, fusing CV visual embeddings with LLMs to raise click through rates by 22\%.
+    \item \textbf{Bangla Handwritten Recognition:} Evaluated CNN based OCR classification on 20K+ Bengali character samples, achieving 94.2\% test accuracy.
+\end{itemize}
